@@ -1,0 +1,14 @@
+streamlit
+opencv-python-headless
+pillow
+numpy
+pandas
+librosa
+soundfile
+scipy
+plotly
+requests
+transformers
+torch
+scikit-learn
+google-genai
